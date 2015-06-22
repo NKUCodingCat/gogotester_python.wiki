@@ -14,7 +14,7 @@
 
 然后最后一行就是数据存储的地址，进去吧
 
-*除了OSX以外的Linux/Unix：请使用Python 2.7+和openssl 1.0以上运行【2014年以后的系统都是这个样子吧】
+* 除了OSX以外的Linux/Unix：请使用Python 2.7+和openssl 1.0以上运行【2014年以后的系统都是这个样子吧】
 
 在解压后的文件夹下面进行`cd /packed`
 
@@ -23,4 +23,4 @@
 剩下的和windows类似
 
 
-*OSX：买个VPN吧，或者阅读README的最后一段
+* OSX：买个VPN吧，或者阅读README的最后一段
