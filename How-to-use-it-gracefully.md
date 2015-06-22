@@ -16,9 +16,13 @@
 
 * 除了OSX以外的Linux/Unix：请使用Python 2.7+和openssl 1.0以上运行【2014年以后的系统都是这个样子吧】
 
-在解压后的文件夹下面进行`cd /packed`
+在解压后的文件夹下面进行`cd packed`
+
+![linux 1](http://i.imgur.com/mdMGzFi.png)
 
 然后`python Main_Gevent.py`
+
+![linux 2](http://i.imgur.com/t7Cqqy0.png)
 
 剩下的和windows类似
 
